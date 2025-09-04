@@ -1,0 +1,64 @@
+# Xilinx Vivado / ISE temporary & build files
+
+# Simulation / synthesis outputs
+*.jou
+*.log
+*.str
+*.rpt
+*.lso
+*.lst
+*.bld
+*.dcp
+*.edn
+*.edf
+*.ncd
+*.ngd
+*.ngc
+*.ngr
+*.psm
+*.xml
+*.xmsgs
+*.xise
+*.xpi
+*.bit
+*.bin
+*.vcd
+*.wdb
+*.jou
+*.twr
+*.twx
+
+# Work / auto-generated folders
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.Xil/
+*.data/
+*.backup/
+*.tmp/
+*.webtalk/
+*.sdk/
+*.vivado/
+*.ip_user_files/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# VSCode or IDE configs (isteğe bağlı)
+.vscode/
+.idea/
+
+# Generated timing/synthesis/implementation reports
+*.mrp
+*.nlf
+*.par
+*.ptwx
+*.syr
+*.twr
+*.twrx
+*.map
+*.prj
